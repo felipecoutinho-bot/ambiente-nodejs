@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "nome": "S 1000 RR",
+        "marca": "BMW",
+        "preço": "R$ 139.900 a  R$ 178.900",
+        "origem": "Alemanha" 
+    },
+    {
+        "id": 2,
+        "nome": "CBR 500R",
+        "marca": "Honda",
+        "preço": "R$ 22.000 a R$ 34.000",
+        "origem": "Japão"
+    },
+    {
+        "id": 3,
+        "nome": "Pop 100",
+        "marca": "Honda",
+        "preço": "R$ 5.500 a R$ 7.500",
+        "origem": "Brasil"
+    },
+    {
+        "id": 4,
+        "nome": "CB 250F",
+        "marca": "Honda",
+        "preço": "R$ 14.500 a R$ 21.000",
+        "origem": " Brasil e Japão"
+    }
+]

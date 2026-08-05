@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "nome": "Sport Clube Corinthians Paulista",
+        "estado": "SP",
+        "titulos mundias": "2",
+        "torcida organizada": "Gaviões da fiel"
+    },
+    {
+        "id": 2,
+        "nome": "Clube Atletico Mineiro",
+        "estado": "MG",
+        "titulos mundias": "0",
+        "torcida organizada": "Galoucura"
+    },
+    {
+        "id": 3,
+        "nome":"Esporte Clube Bahia",
+        "estado": "BA",
+        "titulos mundias": "0",
+        "torcida organizada": "Nação tricolor"
+    },
+    {
+        "id": 4,
+        "nome": "Santos Futebol Clube",
+        "estado": "SP",
+        "titulos mundias": "2",
+        "torcida organizada": "Torcida jovem do Santos"
+    }   
+]

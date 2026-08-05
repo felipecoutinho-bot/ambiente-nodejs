@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "raça": "Labrador",
+        "peso médio": "Varia entre 25 kg e 36 kg",
+        "origem": "Canadá",
+        "cor": "preto, amarelo e chocolate"
+    },
+    {
+        "id": 2,
+        "raça": "Pastor Alemão",
+        "peso médio": "Varia entre 22 kg e 40 kg",
+        "origem": "Alemanha",
+        "cor": "preta (com fundo baio/castanho)"
+    },
+    {
+        "id": 3,
+        "raça": "Dogo Argentino",
+        "peso médio": "Varia entre 40 kg e 45 kg",
+        "origem": "Argentina",
+        "cor": "Completamente branca"
+    },
+    {
+        "id": 4,
+        "raça": "rottweiler",
+        "peso médio": "Varia entre 35 kg e 60 kg",
+        "origem": "Alemanha",
+        "cor": "preta com marcações bem definidas em castanho"
+    }
+]
